@@ -1,0 +1,6 @@
+{
+  "name": "prompts",
+  "version": "0.1.0",
+  "description": "Strict style and isaac's global rules, applied automatically to every session",
+  "outputStyles": "./styles/"
+}

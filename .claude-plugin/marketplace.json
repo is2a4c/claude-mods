@@ -21,6 +21,12 @@
       "description": "Записка перед ответом в peak-часы DeepSeek.",
       "source": "./plugins/deepseek-peak",
       "category": "development"
+    },
+    {
+      "name": "prompts",
+      "description": "Стиль Strict и глобальные правила, применяемые к каждой сессии сами.",
+      "source": "./plugins/prompts",
+      "category": "development"
     }
   ]
 }
